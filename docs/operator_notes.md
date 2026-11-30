@@ -1,6 +1,16 @@
 # Operator notes
 
-## Run the local tire-dumping demo on Windows
+## Run the Lemonade demo on Windows
+
+Install Lemonade and download the local `Qwen3-4B-GGUF` model in the Models tab. From the Melilo repository root, run:
+
+```powershell
+py -3 examples/local-dumping/lemonade_demo.py
+```
+
+Open `http://127.0.0.1:8765/`. See the [demo README](../examples/local-dumping/README.md#run-the-lemonade-browser-demo) for setup, the recording checklist and tests.
+
+## Run the original Ollama tire-dumping demo on Windows
 
 1. Install and open [Ollama for Windows](https://ollama.com/download/windows).
 2. On GitHub, download **Code → Download ZIP** and extract it, or run `git pull` if you already cloned Melilo.
